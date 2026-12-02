@@ -1,0 +1,17 @@
+{
+  "domain": "retim",
+  "name": "RETIM (salubrizare Timiș / Arad)",
+  "codeowners": [
+    "@mbaciu"
+  ],
+  "config_flow": true,
+  "dependencies": [
+    "http"
+  ],
+  "documentation": "https://github.com/mbaciu/ha-retim",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/mbaciu/ha-retim/issues",
+  "requirements": [],
+  "version": "0.2.0"
+}

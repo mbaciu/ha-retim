@@ -1,0 +1,82 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "RETIM – Contul meu",
+        "description": "Autentifică-te cu e-mailul și parola contului RETIM \"Contul meu\" (retim.ro/contul-meu). Home Assistant doar citește facturile; nu plătește niciodată.",
+        "data": {
+          "email": "E-mail",
+          "password": "Parolă"
+        }
+      },
+      "reauth_confirm": {
+        "title": "RETIM – autentificare din nou",
+        "description": "RETIM a refuzat parola salvată. {detail}",
+        "data": {
+          "password": "Parolă"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "RETIM a refuzat autentificarea. {detail}",
+      "cannot_connect": "Portalul RETIM nu răspunde."
+    },
+    "abort": {
+      "already_configured": "Contul RETIM este deja adăugat.",
+      "reauth_successful": "Autentificat din nou."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "amount_due": {
+        "name": "De plată"
+      },
+      "next_due_date": {
+        "name": "Următoarea scadență"
+      },
+      "unpaid_invoices": {
+        "name": "Facturi neplătite"
+      },
+      "latest_invoice": {
+        "name": "Ultima factură"
+      },
+      "last_payment": {
+        "name": "Ultima plată"
+      },
+      "paid_this_year": {
+        "name": "Plătit anul acesta"
+      },
+      "next_invoice": {
+        "name": "Următoarea factură (estimat)"
+      },
+      "persons_billed": {
+        "name": "Persoane facturate"
+      },
+      "tariff": {
+        "name": "Tarif pe persoană"
+      },
+      "account": {
+        "name": "Cont client"
+      }
+    },
+    "binary_sensor": {
+      "payment_due": {
+        "name": "Plată de făcut"
+      },
+      "overdue": {
+        "name": "Plată restantă"
+      }
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Linkuri",
+        "description": "Adresa de bază pentru linkurile la facturile PDF (ex. https://ha.exemplu.ro). Gol = adresa externă a Home Assistant, altfel cea internă.",
+        "data": {
+          "link_base_url": "Adresă de bază"
+        }
+      }
+    }
+  }
+}

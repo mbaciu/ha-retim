@@ -1,0 +1,82 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "RETIM – Contul meu",
+        "description": "Log in with the e-mail and password of your RETIM \"Contul meu\" account (retim.ro/contul-meu). Home Assistant only reads invoices; it never pays.",
+        "data": {
+          "email": "E-mail",
+          "password": "Password"
+        }
+      },
+      "reauth_confirm": {
+        "title": "RETIM – log in again",
+        "description": "RETIM refused the saved password. {detail}",
+        "data": {
+          "password": "Password"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "RETIM refused the login. {detail}",
+      "cannot_connect": "Could not reach the RETIM portal."
+    },
+    "abort": {
+      "already_configured": "This RETIM account is already added.",
+      "reauth_successful": "Logged in again."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "amount_due": {
+        "name": "Amount to pay"
+      },
+      "next_due_date": {
+        "name": "Next due date"
+      },
+      "unpaid_invoices": {
+        "name": "Unpaid invoices"
+      },
+      "latest_invoice": {
+        "name": "Latest invoice"
+      },
+      "last_payment": {
+        "name": "Last payment"
+      },
+      "paid_this_year": {
+        "name": "Paid this year"
+      },
+      "next_invoice": {
+        "name": "Next invoice (estimated)"
+      },
+      "persons_billed": {
+        "name": "Persons billed"
+      },
+      "tariff": {
+        "name": "Tariff per person"
+      },
+      "account": {
+        "name": "Customer account"
+      }
+    },
+    "binary_sensor": {
+      "payment_due": {
+        "name": "Payment due"
+      },
+      "overdue": {
+        "name": "Payment overdue"
+      }
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Links",
+        "description": "Base URL for the invoice PDF links (e.g. https://ha.example.com). Empty = Home Assistant's external URL, else its internal one.",
+        "data": {
+          "link_base_url": "Base URL"
+        }
+      }
+    }
+  }
+}
