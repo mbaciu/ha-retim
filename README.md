@@ -14,7 +14,8 @@ where you tick the invoice and pay by card yourself.
 | `binary_sensor.retim_payment_due` | On while something is unpaid; attribute `overdue` |
 
 ## Install
-HACS → Custom repositories → this repo (Integration) → install → restart →
+**Settings → Marketplace → Add from link** → paste `https://github.com/mbaciu/ha-retim` → install → restart
+Home Assistant. (Before Home Assistant 2026.12: HACS → ⋮ → Custom repositories, type *Integration*.) Then
 Settings → Devices & services → Add integration → **RETIM** → your Contul meu e-mail and password.
 
 If RETIM asks for a password reset (they forced one after 29.10.2026), log in once at
